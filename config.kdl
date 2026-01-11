@@ -1,0 +1,32 @@
+// ==========================================
+//  Ryota's Zellij Config - Nord (Exact Match)
+// ==========================================
+
+theme "nord"
+pane_frames false    // 枠線を消す
+default_layout "nord_cool"
+mouse_mode true
+copy_command "xclip -selection clipboard" // 環境に合わせて wl-copy 等に
+copy_clipboard_on_select true 
+
+themes {
+    nord {
+        // Windows Terminal設定と完全一致させたカラーパレット
+        fg "#D8DEE9"
+        bg "#2E3440"
+        black "#3B4252"
+        red "#BF616A"
+        green "#A3BE8C"
+        yellow "#EBCB8B"
+        
+        // ここが重要：WinTerm設定に合わせて調整
+        blue "#81A1C1"    // WinTermのblueと一致
+        magenta "#B48EAD" // WinTermのpurpleと一致
+        cyan "#88C0D0"    // WinTermのcyanと一致
+        white "#E5E9F0"   // WinTermのwhiteと一致
+        
+        // WinTerm設定には明示的にありませんが、Nord標準のオレンジ(Nord12)を補完
+        // 構文ハイライト等で使われるため必須です
+        orange "#D08770" 
+    }
+}
